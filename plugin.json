@@ -1,0 +1,17 @@
+{
+  "name": "sls-sales-forecast-pipeline-review",
+  "displayName": "Họp rà soát Pipeline và dự báo doanh số bán hàng chính xác",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-sales-forecast-pipeline-review",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Họp rà soát Pipeline và dự báo doanh số bán hàng chính xác - Chuẩn hóa quy trình họp rà soát Pipeline hàng tuần (Pipeline Review) và phương pháp lập dự | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-sales-forecast-pipeline-review cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-sales-forecast-pipeline-review"
+  ]
+}
